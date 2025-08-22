@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Falak 🎂💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #ffb6f0, #ffe6f7);
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ff2e63;
+      margin-top: 50px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    .letters {
+      margin: 30px auto;
+      max-width: 600px;
+      font-size: 1.2em;
+      color: #444;
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      animation: slideUp 2s ease-in-out;
+    }
+    .letter {
+      margin: 15px 0;
+      color: #d63384;
+      font-style: italic;
+    }
+    .heart {
+      position: absolute;
+      color: #ff2e63;
+      font-size: 20px;
+      animation: float 6s infinite;
+    }
+    @keyframes float {
+      0% {transform: translateY(0) rotate(0deg); opacity: 1;}
+      100% {transform: translateY(-800px) rotate(720deg); opacity: 0;}
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes slideUp {
+      from {transform: translateY(50px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday, Falak 🎂💖</h1>
+  <div class="letters">
+    <p class="letter">💌 To my sweetest Falak, even distance can’t stop me from celebrating you today.</p>
+    <p class="letter">💌 You are the most beautiful part of my world, and I’m so lucky to have you.</p>
+    <p class="letter">💌 Happy Birthday, my love. May your day be as magical as your smile.</p>
+  </div>
+
+  <!-- Floating hearts -->
+  <script>
+    function createHeart(){
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.top = '100vh';
+      heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+      heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      document.body.appendChild(heart);
+
+      setTimeout(() => {heart.remove();}, 6000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+
+  <!-- Background music -->
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+  </audio>
+
+</body>
+</html>
